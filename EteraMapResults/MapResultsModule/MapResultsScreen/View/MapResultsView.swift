@@ -43,6 +43,7 @@ struct MapResultsView: View {
                         scrollableSheetMainContent
                         
                     })
+                .enableAppleScrollBehavior()
                 .customBackground(
                     ZStack {
                         Color(.bottomUpSheetBackground)

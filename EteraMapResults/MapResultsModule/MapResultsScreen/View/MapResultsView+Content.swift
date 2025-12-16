@@ -27,14 +27,14 @@ extension MapResultsView {
     }
     
     var scrollableSheetMainContent: some View {
-        ScrollView(.vertical, showsIndicators: false) {
+//        ScrollView(.vertical, showsIndicators: false) {
             LazyVStack {
                 ForEach(viewModel.places) { place in
                     ResultCardView(place: place)
                     
                 }
             }
-        }
+//        }
         
     }
     
